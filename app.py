@@ -5,7 +5,7 @@ import re
 
 st.set_page_config(page_title="服装レコメンド", page_icon="🧥", layout="centered")
 st.title("🧥 天気×日付×性別で服装レコメンド")
-st.caption("Open-Meteo を利用して指定日の天気を取得し、簡易ルールで服装を提案します。APIキー不要。")
+st.caption("地名は手入力です。「大阪市」はOKだけど「大阪」はだめなど、まだまだ使い勝手はイマイチです･･･💦")
 
 # -----------------------------
 # APIs
